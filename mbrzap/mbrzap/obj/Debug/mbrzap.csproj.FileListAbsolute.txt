@@ -1,0 +1,6 @@
+C:\Users\lakri\source\repos\mbrzap\mbrzap\bin\Debug\mbrzap.dll
+C:\Users\lakri\source\repos\mbrzap\mbrzap\bin\Debug\mbrzap.pdb
+C:\Users\lakri\source\repos\mbrzap\mbrzap\obj\Debug\mbrzap.csproj.AssemblyReference.cache
+C:\Users\lakri\source\repos\mbrzap\mbrzap\obj\Debug\mbrzap.csproj.CoreCompileInputs.cache
+C:\Users\lakri\source\repos\mbrzap\mbrzap\obj\Debug\mbrzap.dll
+C:\Users\lakri\source\repos\mbrzap\mbrzap\obj\Debug\mbrzap.pdb
